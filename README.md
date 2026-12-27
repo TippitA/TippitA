@@ -17,7 +17,14 @@ I am developing practical cybersecurity skills through hands-on technical projec
 - B.S. Cybersecurity and Information Assurance
 - Expected Graduation: February 2028
 
-## Technical Skills
+## Professional Certifications
+
+- CompTIA A+
+- CompTIA Network+
+- CompTIA Security+
+- ITIL 4 Foundation
+
+  ##Technical Skills
 
 - Linux Administration and System Hardening
 - Network Security
